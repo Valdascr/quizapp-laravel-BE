@@ -14,7 +14,7 @@ Route::prefix('questions')->group(function () {
     Route::delete('/{id}', [QuizController::class, 'destroy']);
 });
 
-Route::prefix('users')->group(function () {
+Route::prefix('users')->middleware('auth:sanctum')->group(function () {
     Route::get('/', [UserController::class, 'index']);
     Route::post('/', [UserController::class, 'store']);
     Route::get('/{id}', [UserController::class, 'show']);
