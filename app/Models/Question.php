@@ -14,4 +14,9 @@ class Question extends Model
     protected $casts = [
         'answers' => 'array'
     ];
+
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
 }
