@@ -30,10 +30,15 @@ class QuizController extends Controller
 
     }
 
-    public function index()
+    public function index(Request $request)
     {
-        $questions = Question::all();
-        return response()->json($questions);
+        $query = Question::with('answers');
+
+        if ($request->has('category')) {
+            $query->where('category_id', $request->query('category'));
+    }
+
+        return response()->json($query->get());
     }
 
     public function show($id)
