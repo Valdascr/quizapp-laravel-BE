@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 use App\Models\Question;
 // use App\Http\Controllers\Api\DB;
 
-class QuizController extends Controller
+class QuestionController extends Controller
 {
     public function store(Request $request)
     {

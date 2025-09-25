@@ -1,6 +1,6 @@
 <?php
 
-use App\Http\Controllers\Api\QuizController;
+use App\Http\Controllers\Api\QuestionController;
 use App\Http\Controllers\Api\UserController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\CategoryController;
@@ -9,11 +9,11 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::prefix('questions')->group(function () {
-    Route::get('/', [QuizController::class, 'index']);
-    Route::post('/', [QuizController::class, 'store']);
-    Route::get('/{id}', [QuizController::class, 'show']);
-    Route::put('/{id}', [QuizController::class, 'update']);
-    Route::delete('/{id}', [QuizController::class, 'destroy']);
+    Route::get('/', [QuestionController::class, 'index']);
+    Route::post('/', [QuestionController::class, 'store']);
+    Route::get('/{id}', [QuestionController::class, 'show']);
+    Route::put('/{id}', [QuestionController::class, 'update']);
+    Route::delete('/{id}', [QuestionController::class, 'destroy']);
 });
 
 Route::middleware('auth:sanctum')->prefix('users')->group(function () {
@@ -25,6 +25,7 @@ Route::middleware('auth:sanctum')->prefix('users')->group(function () {
 });
 
 Route::get('/categories', [CategoryController::class, 'index']);
+Route::get('/categories/{category}/questions', [CategoryController::class, 'GetQuestionsByCategory']);
 
 Route::post('/register',[LoginController::class, 'register']);
 Route::post('/login', [LoginController::class, 'login']);

@@ -11,4 +11,11 @@ class CategoryController extends Controller
     {
         return Category::all();
     }
+
+    public function GetQuestionsByCategory($categoryId) 
+    {
+        $category = Category::with('questions.answers')->FindOrFail($categoryId);
+        
+        return response()->json($category->questions);
+    }
 }
