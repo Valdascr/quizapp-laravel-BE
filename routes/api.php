@@ -3,6 +3,7 @@
 use App\Http\Controllers\Api\QuestionController;
 use App\Http\Controllers\Api\UserController;
 use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\QuizResultController;
 use App\Http\Controllers\CategoryController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
@@ -30,4 +31,9 @@ Route::get('/categories/{category}/questions', [CategoryController::class, 'GetQ
 Route::post('/register',[LoginController::class, 'register']);
 Route::post('/login', [LoginController::class, 'login']);
 Route::middleware('auth:sanctum')->post('/logout', [LoginController::class, 'logout']);
+
+Route::middleware('auth:sanctum')->group(function () {
+    Route::post('/results', [QuizResultController::class, 'store']);
+    Route::get('/results', [QuizResultController::class, 'index']);
+});
 
