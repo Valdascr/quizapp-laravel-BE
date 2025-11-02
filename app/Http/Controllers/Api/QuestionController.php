@@ -9,9 +9,10 @@ use App\Models\Question;
 
 class QuestionController extends Controller
 {
+    // Ready for the future, but not currently activated
+    
     public function store(Request $request)
     {
-        // dd($request->all());
         $request->validate([
             'question' => 'required|string',
             'answers' => 'required|array',
