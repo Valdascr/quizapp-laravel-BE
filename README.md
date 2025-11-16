@@ -34,7 +34,7 @@ cp .env.example .env
 ```
 
 ## Edit your .env file and set your database credentials:
-```json
+```
 APP_NAME=QuizApp
 APP_URL=http://localhost:8000
 
@@ -60,11 +60,10 @@ php artisan serve
 ```
 
 ## Your API will be running at:
-```json
 http://localhost:8000/api
-```
+
 ## 📁 Project Features
-```json
+```
 ✅ User registration & login
 ✅ JWT-style Bearer token authentication (Laravel Sanctum)
 ✅ Quiz categories and questions with multiple answers
@@ -82,11 +81,9 @@ php artisan test
 ## Optional: Testing environment configuration
 Make sure .env.testing contains:
 
-```json
 APP_ENV=testing
 DB_CONNECTION=sqlite
 DB_DATABASE=:memory:
-```
 
 ## 🧱 Project Structure
 ```
