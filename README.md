@@ -34,7 +34,7 @@ cp .env.example .env
 ```
 
 ## Edit your .env file and set your database credentials:
-```json
+```
 APP_NAME=QuizApp
 APP_URL=http://localhost:8000
 
@@ -60,11 +60,10 @@ php artisan serve
 ```
 
 ## Your API will be running at:
-```json
 http://localhost:8000/api
-```
+
 ## 📁 Project Features
-```json
+```
 ✅ User registration & login
 ✅ JWT-style Bearer token authentication (Laravel Sanctum)
 ✅ Quiz categories and questions with multiple answers
@@ -134,4 +133,3 @@ and feature-level PHPUnit tests.
 
 Use it together with the Quiz App Frontend https://github.com/Valdascr/quizapp-FE
  for the full experience 🎯
-
