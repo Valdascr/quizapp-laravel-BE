@@ -81,7 +81,7 @@ php artisan test
 ## Optional: Testing environment configuration
 Make sure .env.testing contains:
 
-```json
+```
 APP_ENV=testing
 DB_CONNECTION=sqlite
 DB_DATABASE=:memory:
