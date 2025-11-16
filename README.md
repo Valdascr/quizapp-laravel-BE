@@ -18,17 +18,23 @@ It powers the quiz platform that allows users to register, log in, take quizzes,
 
 ## ⚙️ Setup & Installation
 
-1️⃣ Clone the repository
+## 1️⃣ Clone the repository
 ```bash
 git clone https://github.com/Valdascr/quiz-app-backend.git
 cd quiz-app-backend
+```
 
-2️⃣ Install dependencies
+## 2️⃣ Install dependencies
+```bash
 composer install
-3️⃣ Create the .env file
+```
+## 3️⃣ Create the .env file
+```bash
 cp .env.example .env
+```
 
-Edit your .env file and set your database credentials:
+## Edit your .env file and set your database credentials:
+```json
 APP_NAME=QuizApp
 APP_URL=http://localhost:8000
 
@@ -38,21 +44,27 @@ DB_PORT=3306
 DB_DATABASE=quiz_app
 DB_USERNAME=root
 DB_PASSWORD=
-
-4️⃣ Generate application key
+```
+## 4️⃣ Generate application key
+```bash
 php artisan key:generate
+```
 
-5️⃣ Run migrations and seed data
+## 5️⃣ Run migrations and seed data
+```bash
 php artisan migrate --seed
-
-6️⃣ Start the development server
+```
+## 6️⃣ Start the development server
+```bash
 php artisan serve
+```
 
-Your API will be running at:
+## Your API will be running at:
+```json
 http://localhost:8000/api
-
-📁 Project Features
-
+```
+## 📁 Project Features
+```json
 ✅ User registration & login
 ✅ JWT-style Bearer token authentication (Laravel Sanctum)
 ✅ Quiz categories and questions with multiple answers
@@ -60,21 +72,24 @@ http://localhost:8000/api
 ✅ User profile with personal statistics
 ✅ Protected routes for authenticated users
 ✅ Feature tests for key API endpoints
-
-🧪 Testing
-
+```
+## 🧪 Testing
 The project includes Feature tests, which are powered by PHPUnit.
+```bash
 php artisan test
+```
 
-Optional: Testing environment configuration
+## Optional: Testing environment configuration
 Make sure .env.testing contains:
 
+```json
 APP_ENV=testing
 DB_CONNECTION=sqlite
 DB_DATABASE=:memory:
+```
 
-🧱 Project Structure
-
+## 🧱 Project Structure
+```
 app/
  ├─ Http/
  │   ├─ Controllers/
@@ -94,21 +109,20 @@ database/
 tests/
  ├─ Feature/
  └─ Unit/
-
-🔗 Related Repository
-
+```
+## 🔗 Related Repository
 Frontend (React):
 https://github.com/Valdascr/quizapp-FE
 
-📄 License
+## 📄 License
 
 This project is open-source software licensed under the MIT License.
 
-👨‍💻 Author
+## 👨‍💻 Author
 Valdas Cirtautas 
 https://github.com/Valdascr
 
-✅ Summary
+## ✅ Summary
 
 This backend provides a complete Laravel API for the Quiz App, including:
 
@@ -120,4 +134,3 @@ and feature-level PHPUnit tests.
 
 Use it together with the Quiz App Frontend https://github.com/Valdascr/quizapp-FE
  for the full experience 🎯
-
