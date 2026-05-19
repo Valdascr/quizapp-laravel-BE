@@ -68,7 +68,7 @@ class AuthTest extends TestCase
         $token = $user->createToken('api-token')->plainTextToken;
 
         $response = $this->withHeader('Authorization', 'Bearer '.$token)
-                         ->getJson('/api/users/'.$user->id);
+                         ->getJson('/api/user/');
 
         $response->assertStatus(200)
                  ->assertJson([
@@ -81,7 +81,7 @@ class AuthTest extends TestCase
     {
         $user = User::factory()->create();
 
-        $response = $this->getJson('/api/users/'.$user->id);
+        $response = $this->getJson('/api/user/');
 
         $response->assertStatus(401);
     }
